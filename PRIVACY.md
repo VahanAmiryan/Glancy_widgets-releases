@@ -1,12 +1,12 @@
 # Glancy Widgets — Privacy Policy
 
-Last updated: December 20, 2026
+Last updated: December 23, 2026
 Publisher: Amiryan Apps
 Contact: glancywidgets@gmail.com
 
 ## Short version
 
-Glancy Widgets has no account, no ads and no analytics. Your notes, events, reminders, screen time, settings and photos stay on your computer. Glancy connects to the internet only to run features you turn on (weather, lyrics, album covers, translation, bug reports), and sends those services only what the feature needs.
+Glancy Widgets has no account, no ads and no analytics. Your notes, events, reminders, screen time, settings and photos stay on your computer. Glancy connects to the internet only to run features you turn on (weather, lyrics, album covers, bug reports), and sends those services only what the feature needs.
 
 ## What stays on your computer
 
@@ -31,8 +31,8 @@ Each service below gets your IP address, which every internet connection reveals
 | City search in weather | Open-Meteo geocoding; Photon (photon.komoot.io) and Nominatim (OpenStreetMap) as fallbacks | the city name you type |
 | Song lyrics | LRCLIB (lrclib.net) | title, artist, album and length of the song that is playing |
 | Album covers | Apple iTunes Search API | title and artist of the song that is playing |
-| Screen translator | MyMemory (mymemory.translated.net) | the text you chose to translate and the language pair |
 | Report a bug | Google Apps Script → Google Sheet owned by the developer | the text you write, an email only if you enter one, technical details only if you tick that option, app version, language and a random ID that is not linked to you |
+| Screen translator, only in older GitHub versions (before 1.3.66), now removed | MyMemory (mymemory.translated.net) | the text you chose to translate and the language pair |
 
 These services handle the data under their own privacy policies. Glancy does not sell or share data with anyone else.
 
@@ -56,13 +56,13 @@ If this policy changes, the new version is posted at this address with a new dat
 
 # Glancy Widgets — Политика конфиденциальности
 
-Обновлено: 20 декабря 2026 г.
+Обновлено: 23 декабря 2026 г.
 Издатель: Amiryan Apps
 Связь: glancywidgets@gmail.com
 
 ## Коротко
 
-В Glancy Widgets нет аккаунта, рекламы и аналитики. Заметки, события, напоминания, экранное время, настройки и фото остаются на вашем компьютере. В интернет Glancy выходит только для функций, которые вы включили: погода, тексты песен, обложки, перевод, сообщения об ошибках. Сервисам при этом передаётся только то, что нужно для работы функции.
+В Glancy Widgets нет аккаунта, рекламы и аналитики. Заметки, события, напоминания, экранное время, настройки и фото остаются на вашем компьютере. В интернет Glancy выходит только для функций, которые вы включили: погода, тексты песен, обложки, сообщения об ошибках. Сервисам при этом передаётся только то, что нужно для работы функции.
 
 ## Что остаётся на компьютере
 
@@ -87,8 +87,8 @@ If this policy changes, the new version is posted at this address with a new dat
 | Поиск города в погоде | Open-Meteo; запасные: Photon (photon.komoot.io) и Nominatim (OpenStreetMap) | название города, которое вы вводите |
 | Тексты песен | LRCLIB (lrclib.net) | название, исполнитель, альбом и длина играющей песни |
 | Обложки | Apple iTunes Search API | название и исполнитель играющей песни |
-| Экранный переводчик | MyMemory (mymemory.translated.net) | текст, который вы выбрали для перевода, и пара языков |
 | «Сообщить об ошибке» | Google Apps Script → таблица Google разработчика | ваш текст; e-mail, только если вы его ввели; техданные, только если вы отметили этот пункт; версия программы, язык и случайный номер, не связанный с вами |
+| Экранный переводчик, только в старых версиях с GitHub (до 1.3.66), теперь удалён | MyMemory (mymemory.translated.net) | текст, который вы выбрали для перевода, и пара языков |
 
 Эти сервисы обрабатывают данные по своим политикам конфиденциальности. Glancy не продаёт данные и никому больше их не передаёт.
 
